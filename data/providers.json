@@ -1,0 +1,570 @@
+{
+  "lastUpdated": "2026-03-26",
+  "categories": [
+    {
+      "id": "managed-saas",
+      "name": "Managed Cloud SaaS",
+      "description": "Turnkey solutions with zero setup required. Provider handles all infrastructure.",
+      "icon": "cloud"
+    },
+    {
+      "id": "vps-hosting",
+      "name": "VPS Hosting",
+      "description": "Self-hosted on cloud VPS. More control, lower cost, requires some setup.",
+      "icon": "server"
+    },
+    {
+      "id": "cloud-marketplace",
+      "name": "Cloud Marketplace",
+      "description": "One-click deploy on major cloud platforms like AWS, Alibaba, and Tencent.",
+      "icon": "store"
+    },
+    {
+      "id": "hardware-agent",
+      "name": "Hardware + Agent",
+      "description": "Pre-configured physical devices (typically Mac Mini) with agent software.",
+      "icon": "cpu"
+    },
+    {
+      "id": "edge-serverless",
+      "name": "Edge / Serverless",
+      "description": "Run agents on edge networks like Cloudflare Workers. Global, low-latency.",
+      "icon": "zap"
+    },
+    {
+      "id": "installation-services",
+      "name": "Installation Services",
+      "description": "Professional setup and deployment services, especially popular in China.",
+      "icon": "wrench"
+    }
+  ],
+  "providers": [
+    {
+      "name": "GetOpenClaw.ai",
+      "category": "managed-saas",
+      "website": "https://getopenclaw.ai",
+      "priceRange": "$29.50 - $59/mo",
+      "pricingModel": "subscription",
+      "location": "US",
+      "features": [
+        "All AI models (Claude, GPT-4, Gemini)",
+        "Telegram, WhatsApp, Discord, iMessage",
+        "Persistent memory",
+        "Auto-updates",
+        "Priority support"
+      ],
+      "highlights": "50% off first month. Full-featured managed hosting.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "OpenClaw Cloud",
+      "category": "managed-saas",
+      "website": "https://open.claw.cloud",
+      "priceRange": "Free - $39.99/mo",
+      "pricingModel": "freemium",
+      "location": "Global",
+      "features": [
+        "Free tier with GLM-4.7 unlimited",
+        "7-day compute on free plan",
+        "Pro: Claude Sonnet credits + high-perf compute",
+        "Multiple plan tiers"
+      ],
+      "highlights": "Free tier available. GLM-4.7 unlimited on free plan.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "SafeClaw",
+      "category": "managed-saas",
+      "website": null,
+      "priceRange": "$10/mo",
+      "pricingModel": "subscription",
+      "location": "US",
+      "features": [
+        "Containerized isolation",
+        "Secure sandbox",
+        "Founding member pricing"
+      ],
+      "highlights": "Beta stage. Launched on Reddit. $10/mo founding member price.",
+      "launchChannel": "Reddit"
+    },
+    {
+      "name": "Agent37.com",
+      "category": "managed-saas",
+      "website": "https://agent37.com",
+      "priceRange": "$0.99/mo",
+      "pricingModel": "subscription",
+      "location": "US",
+      "features": [
+        "Cheapest managed option",
+        "Shared infra with per-tenant isolation"
+      ],
+      "highlights": "Cheapest managed hosting at $0.99/mo. Launched on HackerNews.",
+      "launchChannel": "HackerNews"
+    },
+    {
+      "name": "NitroClaw",
+      "category": "managed-saas",
+      "website": null,
+      "priceRange": "$100/mo",
+      "pricingModel": "subscription",
+      "location": "US",
+      "features": [
+        "Dedicated server",
+        "$50 API credits included"
+      ],
+      "highlights": "Dedicated server with API credits included.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "RemoteOpenClaw.com",
+      "category": "managed-saas",
+      "website": "https://remoteopenclaw.com",
+      "priceRange": "$600 - $800",
+      "pricingModel": "one-time + subscription",
+      "location": "US",
+      "features": [
+        "Basic one-time setup ($600)",
+        "Pro one-time setup ($800)",
+        "Managed monthly ($600/mo)",
+        "Full service monthly ($800/mo)"
+      ],
+      "highlights": "Premium full-service option with one-time and subscription plans.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "GLBgpt.com",
+      "category": "managed-saas",
+      "website": "https://glbgpt.com",
+      "priceRange": "From $5.80/mo",
+      "pricingModel": "subscription",
+      "location": "Global",
+      "features": [
+        "No region locks",
+        "Instant access",
+        "Predictable pricing"
+      ],
+      "highlights": "Global availability with no region locks.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "OpenClaw.ai",
+      "category": "managed-saas",
+      "website": "https://openclaw.ai",
+      "priceRange": "Free tier available",
+      "pricingModel": "freemium",
+      "location": "US",
+      "features": [
+        "WhatsApp and Telegram integration",
+        "Email inbox management",
+        "Calendar management",
+        "Flight check-in automation"
+      ],
+      "highlights": "Free tier. Focused on personal productivity automation.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "Hostinger",
+      "category": "vps-hosting",
+      "website": "https://hostinger.com",
+      "priceRange": "$3.85 - $47.99/mo",
+      "pricingModel": "subscription",
+      "location": "Global (US/EU/Asia)",
+      "features": [
+        "1-click OpenClaw deploy",
+        "Docker template",
+        "Pre-configured AI credits",
+        "30-day money-back guarantee",
+        "1-4 vCPU, 2-8GB RAM, NVMe"
+      ],
+      "highlights": "Major hosting provider with dedicated OpenClaw template.",
+      "launchChannel": "Affiliate marketing"
+    },
+    {
+      "name": "LumaDock",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "$1.99 - $64.99/mo",
+      "pricingModel": "subscription",
+      "location": "Global",
+      "features": [
+        "AMD EPYC processors",
+        "NVMe storage",
+        "Multiple tiers: Starter, Performance, Premium",
+        "Premium uses Ryzen 9"
+      ],
+      "highlights": "Wide range from budget ($1.99) to premium ($64.99) VPS.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "IONOS",
+      "category": "vps-hosting",
+      "website": "https://ionos.com",
+      "priceRange": "From $3/mo",
+      "pricingModel": "subscription",
+      "location": "EU (Germany)",
+      "features": [
+        "Max data security (German hosting)",
+        "Sandbox for autonomous processes"
+      ],
+      "highlights": "German hosting with strong data security focus.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "DigitalOcean",
+      "category": "vps-hosting",
+      "website": "https://digitalocean.com",
+      "priceRange": "From $5/mo",
+      "pricingModel": "subscription",
+      "location": "Global",
+      "features": [
+        "3 deploy methods: manual, 1-Click, pre-built",
+        "Droplets",
+        "Developer-friendly"
+      ],
+      "highlights": "Popular developer platform with multiple deployment options.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "Hetzner",
+      "category": "vps-hosting",
+      "website": "https://hetzner.com",
+      "priceRange": "From ~$4/mo",
+      "pricingModel": "subscription",
+      "location": "EU (Germany/Finland)",
+      "features": [
+        "Best value in community",
+        "Popular among OpenClaw users"
+      ],
+      "highlights": "Community favorite for price-to-performance ratio.",
+      "launchChannel": "Community"
+    },
+    {
+      "name": "Kamatera",
+      "category": "vps-hosting",
+      "website": "https://kamatera.com",
+      "priceRange": "From $4/mo",
+      "pricingModel": "pay-as-you-go",
+      "location": "Global (13 data centers)",
+      "features": [
+        "Flexible configurations",
+        "Pay-as-you-go",
+        "13 global data centers"
+      ],
+      "highlights": "Flexible pay-as-you-go with 13 global locations.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "BoostedHost",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "Various",
+      "pricingModel": "subscription",
+      "location": "Global",
+      "features": [
+        "NVMe SSD",
+        "High-clock CPU",
+        "Up to 100Gbps network",
+        "Edge locations"
+      ],
+      "highlights": "High-performance hosting with 100Gbps network.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "SSD Nodes",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "From $17/mo",
+      "pricingModel": "subscription",
+      "location": "US",
+      "features": [
+        "5-star rated (241 reviews)"
+      ],
+      "highlights": "Highly rated VPS provider.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "Zap-Hosting",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "Various",
+      "pricingModel": "subscription",
+      "location": "EU",
+      "features": [
+        "Good for Telegram/WhatsApp/Discord bots"
+      ],
+      "highlights": "Focused on bot/agent hosting use cases.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "InterServer",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "Various",
+      "pricingModel": "subscription",
+      "location": "US",
+      "features": [
+        "Ubuntu-based",
+        "Step-by-step tutorial",
+        "WhatsApp/Telegram integration guide"
+      ],
+      "highlights": "Good documentation for OpenClaw setup.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "OpenHosst",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "From $2.99/mo",
+      "pricingModel": "subscription",
+      "location": "Various",
+      "features": [
+        "Docker setup",
+        "Free SSL",
+        "Custom domain"
+      ],
+      "highlights": "Budget managed VPS with Docker support.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "xCloud",
+      "category": "vps-hosting",
+      "website": null,
+      "priceRange": "From $24/mo",
+      "pricingModel": "subscription",
+      "location": "Various",
+      "features": [
+        "Dedicated managed server",
+        "Bring your own API keys"
+      ],
+      "highlights": "Managed server hosting, BYOK model.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "Oracle Cloud",
+      "category": "vps-hosting",
+      "website": "https://cloud.oracle.com",
+      "priceRange": "Free tier available",
+      "pricingModel": "freemium",
+      "location": "Global",
+      "features": [
+        "Always-free ARM instances",
+        "Popular for $0 hosting"
+      ],
+      "highlights": "Free ARM VPS - popular for zero-cost OpenClaw hosting.",
+      "launchChannel": "Community"
+    },
+    {
+      "name": "AWS Marketplace",
+      "category": "cloud-marketplace",
+      "website": "https://aws.amazon.com/marketplace",
+      "priceRange": "AMI pricing + EC2 costs",
+      "pricingModel": "pay-as-you-go",
+      "location": "Global",
+      "features": [
+        "Pre-configured AMI",
+        "1-click deploy",
+        "Full AWS ecosystem"
+      ],
+      "highlights": "Official marketplace listing. Enterprise-ready.",
+      "launchChannel": "Marketplace"
+    },
+    {
+      "name": "AWS Lightsail",
+      "category": "cloud-marketplace",
+      "website": "https://aws.amazon.com/lightsail",
+      "priceRange": "From $5/mo",
+      "pricingModel": "subscription",
+      "location": "Global",
+      "features": [
+        "1-click OpenClaw deploy",
+        "Simplified AWS"
+      ],
+      "highlights": "Simplified AWS with 1-click OpenClaw deployment.",
+      "launchChannel": "Marketplace"
+    },
+    {
+      "name": "Alibaba Cloud",
+      "category": "cloud-marketplace",
+      "website": "https://alibabacloud.com",
+      "priceRange": "From ~$5/mo",
+      "pricingModel": "subscription",
+      "location": "Global (China focus)",
+      "features": [
+        "Simple Application Server",
+        "1-click deploy",
+        "Strong in China market"
+      ],
+      "highlights": "Leading cloud in China market with cheap pricing.",
+      "launchChannel": "Marketplace"
+    },
+    {
+      "name": "Tencent Cloud Lighthouse",
+      "category": "cloud-marketplace",
+      "website": "https://cloud.tencent.com",
+      "priceRange": "From 38 RMB/yr (~$5.30/yr)",
+      "pricingModel": "subscription",
+      "location": "China",
+      "features": [
+        "1-click deploy",
+        "Extremely cheap pricing",
+        "Lighthouse instances"
+      ],
+      "highlights": "Incredibly cheap at ~$5.30/year. Best budget option in China.",
+      "launchChannel": "Marketplace"
+    },
+    {
+      "name": "Alibaba Cloud ECS (Computing Nest)",
+      "category": "cloud-marketplace",
+      "website": "https://alibabacloud.com",
+      "priceRange": "From 199 RMB/yr (~$27/yr)",
+      "pricingModel": "subscription",
+      "location": "China",
+      "features": [
+        "Computing Nest deployment",
+        "ECS instances"
+      ],
+      "highlights": "Budget cloud compute via Alibaba Computing Nest.",
+      "launchChannel": "Marketplace"
+    },
+    {
+      "name": "Immers Cloud",
+      "category": "cloud-marketplace",
+      "website": null,
+      "priceRange": "Various",
+      "pricingModel": "pay-as-you-go",
+      "location": "Various",
+      "features": [
+        "GPU server options",
+        "Image marketplace"
+      ],
+      "highlights": "GPU-enabled cloud with image marketplace.",
+      "launchChannel": "Marketplace"
+    },
+    {
+      "name": "Perplexity Personal Computer",
+      "category": "hardware-agent",
+      "website": "https://perplexity.ai",
+      "priceRange": "$200/mo + Mac Mini hardware",
+      "pricingModel": "hardware + subscription",
+      "location": "US",
+      "features": [
+        "Pre-configured Mac Mini M4 16GB",
+        "19 AI models (OpenAI, Anthropic, Google)",
+        "24/7 always-on agent",
+        "Local file and app access",
+        "Digital proxy capabilities"
+      ],
+      "highlights": "First major hardware + AI agent bundle. Announced Mar 2026. Direct competitor to DIY setups.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "DIY Mac Mini Setup",
+      "category": "hardware-agent",
+      "website": null,
+      "priceRange": "$599+ hardware + $20-200/mo API",
+      "pricingModel": "one-time + pay-as-you-go",
+      "location": "Global",
+      "features": [
+        "Mac Mini M4 or M4 Pro",
+        "Full macOS environment",
+        "Complete control",
+        "Most common setup in community"
+      ],
+      "highlights": "Most popular setup. Caused Mac Mini M4 sellout in Jan 2026.",
+      "launchChannel": "Community"
+    },
+    {
+      "name": "ServerRoom.net",
+      "category": "hardware-agent",
+      "website": "https://serverroom.net",
+      "priceRange": "Various",
+      "pricingModel": "subscription",
+      "location": "Various",
+      "features": [
+        "Dedicated bare metal",
+        "Enterprise-grade",
+        "SLA guaranteed uptime"
+      ],
+      "highlights": "Enterprise bare metal with SLA guarantees.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "Cloudflare Moltworker",
+      "category": "edge-serverless",
+      "website": "https://github.com/anthropics/moltworker",
+      "priceRange": "$5 - $110/mo",
+      "pricingModel": "pay-as-you-go",
+      "location": "Global (Cloudflare network)",
+      "features": [
+        "Serverless edge compute",
+        "Workers + R2 + Durable Objects",
+        "Free tier: 100k req/day",
+        "Open-source",
+        "Global edge network"
+      ],
+      "highlights": "Open-source serverless option. Realistic 24/7 cost: $51-110/mo.",
+      "launchChannel": "Open-source"
+    },
+    {
+      "name": "Vercel",
+      "category": "edge-serverless",
+      "website": "https://vercel.com",
+      "priceRange": "Various",
+      "pricingModel": "pay-as-you-go",
+      "location": "Global",
+      "features": [
+        "Serverless functions",
+        "Building OpenClaw agent hosting infrastructure"
+      ],
+      "highlights": "Building dedicated OpenClaw hosting infrastructure.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "SetupClaw",
+      "category": "installation-services",
+      "website": null,
+      "priceRange": "$3,000 - $5,000",
+      "pricingModel": "one-time",
+      "location": "Global",
+      "features": [
+        "Cloud deployment ($3,000)",
+        "Full setup ($5,000)",
+        "Professional service"
+      ],
+      "highlights": "Professional setup service for businesses.",
+      "launchChannel": "Direct"
+    },
+    {
+      "name": "Taobao Sellers (China)",
+      "category": "installation-services",
+      "website": "https://taobao.com",
+      "priceRange": "From 10 RMB (~$1.40)",
+      "pricingModel": "one-time",
+      "location": "China",
+      "features": [
+        "Remote installation",
+        "Ultra-cheap",
+        "500+ orders"
+      ],
+      "highlights": "Ultra-cheap remote install. 500+ orders on Taobao.",
+      "launchChannel": "Taobao"
+    },
+    {
+      "name": "Chinese Enterprise Services",
+      "category": "installation-services",
+      "website": null,
+      "priceRange": "$1,400 - $2,200",
+      "pricingModel": "one-time + ongoing",
+      "location": "China",
+      "features": [
+        "Needs analysis",
+        "On-site deployment",
+        "Model configuration",
+        "Staff training",
+        "Long-term maintenance"
+      ],
+      "highlights": "Full enterprise deployment with training and maintenance.",
+      "launchChannel": "WeChat/B2B"
+    }
+  ]
+}
